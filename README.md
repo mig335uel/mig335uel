@@ -12,11 +12,11 @@ My core focus lies in **Zero-Trust Security**, **E2EE (End-to-End Encryption)**,
 
 *(Note: My core repositories are kept private due to active commercialization and intellectual property protection, but the products are live in production).*
 
-### 🏰 Ágora - Private Cross-Platform Social Network
+### 🏰 Ágora & Kaia Ecosystem - Private Cross-Platform Social Network
 *Currently available on the [App Store] | Android rollout in progress.*
 
-A highly secure, cross-platform social network (iOS, Android, Windows) built with a microservices architecture.
-* **Tech Stack:** React Native, TypeScript, Node.js, PostgreSQL/Supabase, C++, C#, Swift, Kotlin, Assembly (x64/ARM64).
+A highly secure, cross-platform social network (iOS, Android, Windows) supported by a scalable microservices backend.
+* **Architecture & API:** Designed a robust REST API using **NestJS** and TypeScript to serve multiple clients, extracting critical domains (Authentication, Feed processing, Hardware Validation) into dedicated, scalable modules backed by PostgreSQL/Supabase.
 * **Algorithms & Data:** Engineered a native in-database recommendation engine (PL/pgSQL) that calculates personalized "For You" feeds using time-decay gravity, viral normalization, and implicit user feedback (dwell-time tracking).
 * **Security & Low-Level:** Designed a Zero-Trust and E2EE pipeline backed by hardware keystores (TPM 2.0, Apple Secure Enclave). Integrated an anti-reverse engineering "Bunker" using direct ASM Syscalls to evade OS API hooking, block debuggers, and perform RWX memory scanning.
 * **Attestation:** Strict hardware validation flows via Google Play Integrity (Strong Integrity) and Apple DeviceCheck.
@@ -47,6 +47,7 @@ A high-traffic, independent digital media platform with a custom editorial infra
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Backend & Infrastructure
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -54,10 +55,10 @@ A high-traffic, independent digital media platform with a custom editorial infra
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
 ### Concepts & Methodologies
-`AI-Driven Development` `Prompt Engineering` `Zero-Trust Architecture` `Hardware Attestation` `Headless CMS` `E2EE`
+`AI-Driven Development` `Prompt Engineering` `Zero-Trust Architecture` `Hardware Attestation` `Headless CMS` `E2EE` `Microservices`
 
 ---
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](PON_AQUÍ_EL_ENLACE_A_TU_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mig334uel/)
